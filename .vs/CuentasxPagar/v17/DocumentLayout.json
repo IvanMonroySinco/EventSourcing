@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|c:\\fuentesnet3.0\\ejemplos\\contabilidad\\cuentasxpagar\\cuentasxpagar.domain\\commandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|solutionrelative:cuentasxpagar.domain\\commandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|c:\\fuentesnet3.0\\ejemplos\\contabilidad\\cuentasxpagar\\cuentasxpagar.domain\\aggregateroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|solutionrelative:cuentasxpagar.domain\\aggregateroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|c:\\fuentesnet3.0\\ejemplos\\contabilidad\\cuentasxpagar\\cuentasxpagar.domain\\commandrouter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|solutionrelative:cuentasxpagar.domain\\commandrouter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|c:\\fuentesnet3.0\\ejemplos\\contabilidad\\cuentasxpagar\\cuentasxpagar.domain\\domainextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|solutionrelative:cuentasxpagar.domain\\domainextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|c:\\fuentesnet3.0\\ejemplos\\contabilidad\\cuentasxpagar\\cuentasxpagar.domain\\eventstream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|solutionrelative:cuentasxpagar.domain\\eventstream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|c:\\fuentesnet3.0\\ejemplos\\contabilidad\\cuentasxpagar\\cuentasxpagar.domain\\ieventstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|solutionrelative:cuentasxpagar.domain\\ieventstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|c:\\fuentesnet3.0\\ejemplos\\contabilidad\\cuentasxpagar\\cuentasxpagar.domain\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|solutionrelative:cuentasxpagar.domain\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|c:\\fuentesnet3.0\\ejemplos\\contabilidad\\cuentasxpagar\\cuentasxpagar.domain\\storedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|solutionrelative:cuentasxpagar.domain\\storedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|c:\\fuentesnet3.0\\ejemplos\\contabilidad\\cuentasxpagar\\cuentasxpagar.domain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE96338-BD00-4A66-A9D6-903D80912DD2}|CuentasxPagar.Domain\\CuentasxPagar.Domain.csproj|solutionrelative:cuentasxpagar.domain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StoredEvent.cs",
+              "DocumentMoniker": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\StoredEvent.cs",
+              "RelativeDocumentMoniker": "CuentasxPagar.Domain\\StoredEvent.cs",
+              "ToolTip": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\StoredEvent.cs",
+              "RelativeToolTip": "CuentasxPagar.Domain\\StoredEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:07:03.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\Program.cs",
+              "RelativeDocumentMoniker": "CuentasxPagar.Domain\\Program.cs",
+              "ToolTip": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\Program.cs",
+              "RelativeToolTip": "CuentasxPagar.Domain\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:07:01.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "INotificationService.cs",
+              "DocumentMoniker": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\INotificationService.cs",
+              "RelativeDocumentMoniker": "CuentasxPagar.Domain\\INotificationService.cs",
+              "ToolTip": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\INotificationService.cs",
+              "RelativeToolTip": "CuentasxPagar.Domain\\INotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:06:50.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEventStore.cs",
+              "DocumentMoniker": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\IEventStore.cs",
+              "RelativeDocumentMoniker": "CuentasxPagar.Domain\\IEventStore.cs",
+              "ToolTip": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\IEventStore.cs",
+              "RelativeToolTip": "CuentasxPagar.Domain\\IEventStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:06:43.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EventStream.cs",
+              "DocumentMoniker": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\EventStream.cs",
+              "RelativeDocumentMoniker": "CuentasxPagar.Domain\\EventStream.cs",
+              "ToolTip": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\EventStream.cs",
+              "RelativeToolTip": "CuentasxPagar.Domain\\EventStream.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:06:31.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DomainExtensions.cs",
+              "DocumentMoniker": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\DomainExtensions.cs",
+              "RelativeDocumentMoniker": "CuentasxPagar.Domain\\DomainExtensions.cs",
+              "ToolTip": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\DomainExtensions.cs",
+              "RelativeToolTip": "CuentasxPagar.Domain\\DomainExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:06:23.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CommandRouter.cs",
+              "DocumentMoniker": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\CommandRouter.cs",
+              "RelativeDocumentMoniker": "CuentasxPagar.Domain\\CommandRouter.cs",
+              "ToolTip": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\CommandRouter.cs",
+              "RelativeToolTip": "CuentasxPagar.Domain\\CommandRouter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:06:10.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CommandHandler.cs",
+              "DocumentMoniker": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\CommandHandler.cs",
+              "RelativeDocumentMoniker": "CuentasxPagar.Domain\\CommandHandler.cs",
+              "ToolTip": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\CommandHandler.cs",
+              "RelativeToolTip": "CuentasxPagar.Domain\\CommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:03:12.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AggregateRoot.cs",
+              "DocumentMoniker": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\AggregateRoot.cs",
+              "RelativeDocumentMoniker": "CuentasxPagar.Domain\\AggregateRoot.cs",
+              "ToolTip": "C:\\FuentesNET3.0\\Ejemplos\\Contabilidad\\CuentasxPagar\\CuentasxPagar.Domain\\AggregateRoot.cs",
+              "RelativeToolTip": "CuentasxPagar.Domain\\AggregateRoot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:02:54.956Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
